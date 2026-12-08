@@ -80,7 +80,7 @@ void Backend::get_data(QString name_house){
                 m_images.clear();
                 QJsonArray arr = obj.value("images").toArray();
                 for(auto v : arr) m_images << v.toString();
-                qDebug() << "Parsed title:" << m_title;
+                
                 emit dataChanged();
                 reply1->deleteLater();
 
