@@ -33,20 +33,20 @@ Page {
 
 
 
-            // === 5 مصابيح مجهدين موزعين على المدينة ===
+            
             Node {
                 id: cityLights
 
-                // 1 - الوسط
+                
                 PointLight {
-                    position: Qt.vector3d(0, 1000, 0)
+                    position: Qt.vector3d(0, 1010, 0)
                     brightness: 300
                     color: "white"
                     castsShadow: true
                     shadowFactor: 90
                     shadowBias: 10
                 }
-                // 2 - القنت الفوق على اليسار
+               
                 PointLight {
                     position: Qt.vector3d(-3500, 1000, -1500)
                     brightness: 250
@@ -54,7 +54,7 @@ Page {
                     castsShadow: true
                     shadowFactor: 90
                 }
-                // 3 - القنت الفوق على اليمين
+                
                 PointLight {
                     position: Qt.vector3d(3500, 1000, -1500)
                     brightness: 250
@@ -62,7 +62,7 @@ Page {
                     castsShadow: true
                     shadowFactor: 90
                 }
-                // 4 - القنت التحت على اليسار
+                
                 PointLight {
                     position: Qt.vector3d(-3500, 1000, 1500)
                     brightness: 250
@@ -70,7 +70,7 @@ Page {
                     castsShadow: true
                     shadowFactor: 90
                 }
-                // 5 - القنت التحت على اليمين
+               
                 PointLight {
                     position: Qt.vector3d(3500, 1000, 1500)
                     brightness: 250
@@ -140,7 +140,7 @@ Page {
         y:parent.height*0.001
         MouseArea {
                 anchors.fill: parent
-                hoverEnabled: true // هادي ضروري باش يخدم onEntered و onExited
+                hoverEnabled: true 
 
                 onEntered: {
                     backend.changeColor(3,"#911111")
