@@ -10,15 +10,15 @@ Page {
                 anchors.top: parent.top
                 anchors.horizontalCenter: parent.horizontalCenter
                 anchors.topMargin: 50
-                text: "🎇Immo🎇"
+                text: "Immo"
                 font.family: "Cinzel"
                 font.bold: true
                 font.pointSize: 20
 
                 SequentialAnimation on rotation {
-                                loops: Animation.Infinite // كرر كل التسلسل للأبد
+                                loops: Animation.Infinite 
 
-                                // الحركة 1: اذهب
+                                
                                 NumberAnimation {
                                     easing.type: Easing.InQuad
                                     from: -20
@@ -27,13 +27,13 @@ Page {
                                     //easing.type: Easing.OutSine
 
                                 }
-                                // الحركة 2: ارجع
+                                
                                 NumberAnimation {
                                     easing.type: Easing.InQuad
-                                    from: 20
-                                    to: -20
+                                    from: 15
+                                    to: -15
                                     duration: 1000
-                                    //easing.type: Easing.InCubic
+                                    
                                 }
                             }
 
@@ -68,7 +68,7 @@ Page {
         y:parent.height*0.5
         MouseArea {
                 anchors.fill: parent
-                hoverEnabled: true // هادي ضروري باش يخدم onEntered و onExited
+                hoverEnabled: true 
 
                 onEntered: {
                     backend.changeColor(0,"#2d2d2d")
@@ -121,8 +121,7 @@ Page {
         y:parent.height*0.5
         MouseArea {
                 anchors.fill: parent
-                hoverEnabled: true // هادي ضروري باش يخدم onEntered و onExited
-
+                hoverEnabled: true 
                 onEntered: {
                     backend.changeColor(1,"#2d2d2d")
 
@@ -175,7 +174,7 @@ Page {
         y:parent.height*0.5
         MouseArea {
                 anchors.fill: parent
-                hoverEnabled: true // هادي ضروري باش يخدم onEntered و onExited
+                hoverEnabled: true
 
                 onEntered: {
                     backend.changeColor(2,"#2d2d2d")
