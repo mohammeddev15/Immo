@@ -44,9 +44,7 @@ void Backend::get_data(QString name_house){
             if(doc.isObject()){
 
                 QJsonObject obj = doc.object();
-                if(obj.isEmpty()){
-                    qDebug() << "JSON empty - dar_15 ma kaynach f /doha/ !";
-                }
+                
                 m_title = obj.value("title").toString();
                 m_type = obj.value("type").toString();
                 m_status = obj.value("status").toString();
@@ -84,7 +82,7 @@ void Backend::get_data(QString name_house){
                 for(auto v : arr) m_images << v.toString();
                 qDebug() << "Parsed title:" << m_title;
                 emit dataChanged();
-
+                reply1->deleteLater();
 
 
             }
